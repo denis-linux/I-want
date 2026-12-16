@@ -42,3 +42,11 @@
 ## English
 
 I Want is a personal research notebook about the reported experience of articulating a desire or need and later obtaining a corresponding outcome, sometimes without having planned every intermediate step. The project explores goal formulation, attention, planning, delegation, social assistance, available resources and chance as possible explanations. Its purpose is to learn from practical outcomes, not to assert that wishes alone cause external events. The causal mechanism is unknown.
+
+
+## Как развивать идею с помощью ИИ
+- [Опыт / experience.md](experience.md) — файл свободных рассказов; для непубличных записей использовать приватную копию.
+- [Research](research/README.md) — индекс обезличенных исследовательских результатов.
+- [EDR — Experience-Driven Research](https://github.com/denis-linux/methodology/blob/main/experience-driven-research.md) — пошаговая метаметодология: опыт → механизмы → научные аналоги → выводы исследователей → проверяемые продолжения.
+
+Команда для ИИ: «Прочитай experience.md (или предоставленный приватный файл), предыдущие исследования и EDR. Не меняй мои исходные записи. Извлеки кандидаты механизмов, найди и проверь научные источники, объясни, к чему пришли авторы и что применимо к моей цели, предложи проверяемые направления развития. Сохрани обезличенный отчёт в research/ и обнови его индекс. Отдельно укажи альтернативы, неизвестное и отрицательные результаты. Не публикуй личные записи без отдельного разрешения». Запуск происходит по запросу; автоматического агента пока нет.
